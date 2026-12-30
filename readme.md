@@ -35,4 +35,4 @@ The intent behind this package is not to "humanize" AI generations so that they 
 
 ## Resources
 
-- [WP:AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+- [Signs of AI Writing from Wikipedians](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
