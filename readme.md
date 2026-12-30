@@ -6,7 +6,7 @@
 [![Release](https://github.com/jncraton/sloplint/actions/workflows/release.yml/badge.svg)](https://github.com/jncraton/sloplint/actions/workflows/release.yml)
 [![PyPI](https://github.com/jncraton/sloplint/actions/workflows/pypi.yml/badge.svg)](https://github.com/jncraton/sloplint/actions/workflows/pypi.yml)
 
-A linter to detect AI-generated markdown prose
+A linter to detect AI-isms in English text
 
 ## Installation
 
