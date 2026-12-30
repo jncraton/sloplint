@@ -82,13 +82,10 @@ triggers = {
         "",
     ),
     # https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing#Hedging_disclaimers_about_source_availability_and_recommended_usage
-    "should be treated as": None,
-    "should be presented as": None,
+    "(should|may)( not)? be (treated|presented) as": None,
     "based on available information": None,
-    "does not by itself establish that": None,
-    "does not establish that": None,
-    "details are limited": None,
-    "details are scarce": None,
+    "does not( by itself)? establish": None,
+    "details are (limited|scarce)": None,
     "not widely (available|disclosed|discussed)": None,
     "(provided|available) (sources|search results)": None,
 }
@@ -99,7 +96,7 @@ for trigger in triggers:
 
     rule, replacement = triggers[trigger]
 
-    if not "\\" in rule and not "?" in rule:
+    if not "\\" in rule and not "?" in rule and not "|" in rule:
         rule = re.escape(rule)
         rule = rule.replace("\\.\\.\\.", "(.*?)")
         if rule[0].isalnum():
@@ -237,7 +234,7 @@ def lint(content: str) -> list[str]:
     []
 
     >>> lint('suspension should be treated as religious tradition rather than as an')
-    ['1: should be treated as']
+    ['1: (should|may)( not)? be (treated|presented) as']
     """
     issues: list[str] = []
 
